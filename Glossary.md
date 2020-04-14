@@ -1,4 +1,4 @@
-In qwikgame parlace; Matches are Played between Rival players at Venues.
+In qwikgame parlace; [Matches](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#match) are Played between [Rival](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#rival) players at [Venues](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#venue).
 
 ***
 
