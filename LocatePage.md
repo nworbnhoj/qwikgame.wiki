@@ -4,7 +4,7 @@ The Locate Page helps a Player to nominate a Venue by either selecting an existi
 ## Design Intent
 
 ### Existing Venues
-A list of up to 5 existing qwikgame venues are offered to the Player. These 5 venues are selected based on simple word matches with the contents of the New Venue Form. This list is updated dynamically as the Player adds more words to the New Venue Form.
+A list of up to 5 existing qwikgame venues are offered to the Player. These 5 venues are selected based on simple word matches with the contents of the New Venue Form. This list is updated dynamically (todo) as the Player adds more words to the New Venue Form.
 
 Each existing Venue button contains the [VID](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#vid) and the number of Players listing the Venue as a Favorite. The intent firstly is to present the Player with the full unique [VID](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#vid) (rather than the SVID). Secondly, the Player has the opportunity to select the most patronised Venue. This is an important "winner takes all" approach for a single [VID](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#vid) to capture the bulk of the Favorites, and allow duplicates of the same physical venue to fade into obscurity (and eventually be merged or deleted). 
 
