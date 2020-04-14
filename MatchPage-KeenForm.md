@@ -1,16 +1,15 @@
 ## Design Intent
 
 ### GameSelect
-Allow  Player to nominate a Game for the Match.
+Allows a  Player to nominate a Game for the Match.
 
 Changing the Game selection causes the list of [SVID](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#svid)'s to update (Server JSON call)
 
 
 ### VenueInput
-Allow a Player to nominate a venue for a Match.
+Allows a Player to nominate a venue for a Match.
 This input is associated with a list of [SVID](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#svid)'s (Name | Locality) for the currently selected Game. The Player can type a description of the Venue, or select from the [SVID](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#svid) list (which narrows as the Player types).
 
-The list is narrowed as the Player types. The Player can select a [SVID](https://github.com/nworbnhoj/qwikgame/wiki/Glossary#svid) from
 
 
 ### VenuePin
