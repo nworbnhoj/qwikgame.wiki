@@ -4,6 +4,7 @@ In qwikgame parlace; Matches are Played between Rival players at Venues.
 
 ### Match
 
+### Parity
 
 ### Rival
 
