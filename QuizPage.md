@@ -10,5 +10,5 @@ The Player is presented with a puzzle such as 5+7=? and there are a number of vi
 
 If the Player fails the first quiz, then another quiz is presented, along with a running score-card below the quiz panel. The Player must pass more quiz than they fail overall to be recognised as human. This progression makes it difficult for a bot to learn how to pass the quiz by brute force.
 
-The player can choose to skip a difficult quiz with no penalty.
+The Player can choose to skip a difficult quiz with no penalty.
 
